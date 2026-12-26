@@ -1,3 +1,4 @@
+import '/style.css';
 import { createScene } from './game/scene.js';
 
 const app = document.querySelector('#app');
